@@ -9,7 +9,8 @@ and pinned Call and Quote buttons on phones.
 Placeholder images are included — replace them with your own photos (same file names and sizes) before launch. The live demo uses example photos that are not included in the download.
 
 **Want more?** The $29 full version has Home, Services, Gallery, Contact and Privacy pages, a photo gallery with
-lightbox, service area, sample reviews, FAQ, a full quote form and a 404 page:
+lightbox, service area, sample reviews, FAQ, a full quote form and a 404 page. It also includes a no-code setup page
+(type in your info, add photos, and download your finished site) and a step-by-step go-live guide:
 **https://templates.pewterpixel.com/lawn/**
 
 ## Use it
